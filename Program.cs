@@ -25,14 +25,8 @@ electricUnit = Convert.ToDouble(Console.ReadLine());
 Console.WriteLine("Does the room have a car parking space? (yes/no)");
 hasCar = Console.ReadLine();
 
-if (waterUnit > 0)
-{
-    waterCost = waterUnit * 15; 
-}
-else  if (electricUnit > 0)
-{
-    electricCost = electricUnit * 7;
-}
+waterCost = waterUnit * 15;
+electricCost = electricUnit * 8;
 
 if (hasCar.ToLower() == "yes")
 {
@@ -42,7 +36,8 @@ else
 {
     parkingCost = 0;
 }
-var totalRent = roomPrice + waterCost + electricCost + parkingCost;
+
+totalRent = roomPrice + waterCost + electricCost + parkingCost;
 
 Console.WriteLine("Room number : " + roomNumber);
 Console.WriteLine("Room price : " + roomPrice);
